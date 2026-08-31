@@ -1,0 +1,21 @@
+name: Feature request
+description: Propose a capability or integration.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: owner
+    attributes:
+      label: Where should this responsibility live?
+      description: Explain why an existing component cannot own it, if you propose a new subsystem.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or workload
+      description: Benchmarks, compatibility need, or reproducible use case.

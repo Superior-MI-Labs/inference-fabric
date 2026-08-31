@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Inference Fabric in research or engineering work, please cite this software and technical report."
+title: "Superior MI Labs - Inference Fabric"
+type: software
+authors:
+  - family-names: Dowell
+    given-names: Emerson Francis
+version: 0.17.0-dev
+date-released: 2026-08-31
+abstract: "A model-agnostic inference reuse, single-flight, continuity, context, and backend-capability layer for reducing redundant language-model computation."
+license: Apache-2.0
