@@ -1,6 +1,6 @@
 # Inference Fabric coding contract
 
-Read README.md, BENCHMARKS.md, REPRODUCIBILITY.md and docs/COMPATIBILITY.md for changes. Own safe scoped reuse/coalescing and continuity, not backend-native execution/KV caches. Preserve model/backend identity and private scope isolation. Keep conservative fallback; similarity alone is not evidence of response equivalence. Preserve experimental flags and distinguish observed metrics from hypotheses.
+Start with relevant source/tests and README setup. Read applicable docs/COMPATIBILITY.md sections for boundary changes; BENCHMARKS.md and REPRODUCIBILITY.md for benchmark/reproduction or performance claims. Own safe scoped reuse/coalescing and continuity, not backend-native execution/KV caches. Preserve model/backend identity and private scope isolation. Keep conservative fallback; similarity alone is not evidence of response equivalence. Preserve experimental flags and distinguish observed metrics from hypotheses.
 
 Use the existing tests and reproduction procedure; compare like workloads, backend cache modes and correctness controls. Record exact runs and negative outcomes; do not advertise benchmark gains as universal. Use synthetic/private-scope fixtures and no real user data.
 
